@@ -1,5 +1,7 @@
 # JQ6500-16P sold with a GD380D chip — fix silent MP3 playback on Windows
 
+[Open the illustrated PDF guide](output/pdf/GD380D-Playback-Guide.pdf) · Four printable pages with Windows examples, a board diagram and the K1–K5 button test.
+
 Plugged in a 16-pin MP3 board and saw a small USB drive instead of a CD-ROM with `MusicDownload.exe`? Already formatted it, copied songs, and heard nothing when you pressed a button?
 
 On our **HW-896V2.0.2** board, playback worked after we copied four ordinary MP3s **one at a time to the top level of the USB drive**, safely ejected it, disconnected the PC, and tested the buttons with standalone power. We kept the existing FAT12 filesystem. We never flashed firmware or installed an uploader.
